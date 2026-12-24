@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 # Prints the greeting used by the release notes.
-echo "Helo, world"
+echo "Hello, world"
